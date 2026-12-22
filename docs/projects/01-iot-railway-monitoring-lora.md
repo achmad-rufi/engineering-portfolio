@@ -8,6 +8,7 @@
 | **Perangkat Keras** | ESP32-S3, Heltec HTIT-TX (Wireless Tracker), Modul MicroSD |
 | **Protokol & Format** | LoRa, ASCII Aggregation, Binary Packet (220-byte), Binary v3 + HMAC (224-byte) |
 | **Status** | Prototipe, pengujian MicroSD berhasil, & dokumentasi PRD terpaket |
+| **Repositori Kode** | [achmad-rufi/IoT_Railway_Monitoring](https://github.com/achmad-rufi/IoT_Railway_Monitoring) |
 | **Sumber Riwayat** | ChatGPT — *Iot project dan web* (`Simulasi LoRa ESP32 S3`) |
 
 ---

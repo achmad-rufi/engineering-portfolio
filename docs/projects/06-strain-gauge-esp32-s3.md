@@ -7,6 +7,7 @@
 | **Kategori** | Instrumentation / Embedded Sensing |
 | **Perangkat Keras** | Sensor Foil BF350-3AA, Modul Amplifier Y3 Strain Gauge, Pembagi Tegangan (10 kΩ & 22 kΩ), ESP32-S3 (`GPIO5`) |
 | **Status** | Setup eksperimental, pembacaan Serial Monitor & panduan kalibrasi |
+| **Repositori Terkait** | [achmad-rufi/IoT_Railway_Monitoring](https://github.com/achmad-rufi/IoT_Railway_Monitoring) |
 | **Sumber Riwayat** | ChatGPT — *Iot project dan web* (`Penjelasan Sensor Strain Gauge`) |
 
 ---

@@ -8,6 +8,7 @@
 | **Perangkat Keras TX** | ESP32, Dual Joystick (Throttle & Steering), Steering Trim, Reverse Switch, Buzzer, nRF24L01 |
 | **Perangkat Keras RX** | ESP32-C3, nRF24L01, ESC Motor, 2× Rudder Servo |
 | **Status** | Firmware TX/RX & dokumentasi repo terpaket (`RC_Boat_TX_RX_GitHub.zip`) |
+| **Repositori Kode** | [achmad-rufi/RC_Boat_TX_RX](https://github.com/achmad-rufi/RC_Boat_TX_RX) |
 | **Sumber Riwayat** | ChatGPT — *Tanya apa aja* (`Rapikan Proyek RX TX`) |
 
 ---

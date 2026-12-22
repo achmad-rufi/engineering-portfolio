@@ -28,15 +28,15 @@ flowchart LR
 ## Daftar Proyek Terdokumentasi
 
 ### 1. IoT, Embedded Systems, RF & Power Electronics
-| # | Proyek | Teknologi Utama | Status | Dokumentasi |
+| # | Proyek | Teknologi Utama | Repo Kode / Status | Dokumentasi |
 |---|---|---|---|---|
-| 01 | **IoT Railway Monitoring (LoRa)** | ESP32-S3, Heltec HTIT-TX, LoRa, MicroSD, HMAC Binary Protocol | Prototipe & PRD Terpaket | [01-iot-railway-monitoring-lora.md](docs/projects/01-iot-railway-monitoring-lora.md) |
-| 02 | **RC Boat Wireless TX/RX** | ESP32, ESP32-C3, nRF24L01, ESC, Dual Servo, Failsafe | Kode TX/RX & Repo Terpaket | [02-rc-boat-wireless-tx-rx.md](docs/projects/02-rc-boat-wireless-tx-rx.md) |
+| 01 | **IoT Railway Monitoring (LoRa)** | ESP32-S3, Heltec HTIT-TX, LoRa, MicroSD, HMAC Binary Protocol | [GitHub Repo](https://github.com/achmad-rufi/IoT_Railway_Monitoring) · Prototipe & PRD | [01-iot-railway-monitoring-lora.md](docs/projects/01-iot-railway-monitoring-lora.md) |
+| 02 | **RC Boat Wireless TX/RX** | ESP32, ESP32-C3, nRF24L01, ESC, Dual Servo, Failsafe | [GitHub Repo](https://github.com/achmad-rufi/RC_Boat_TX_RX) · Kode TX/RX | [02-rc-boat-wireless-tx-rx.md](docs/projects/02-rc-boat-wireless-tx-rx.md) |
 | 03 | **Universal Multi-Vehicle RC Remote** | ESP32, ESP32-C3 / Arduino Nano, nRF24L01+ PA/LNA, OLED 0.96", MINI560 | Desain Arsitektur & PRD | [03-universal-rc-remote-nrf24.md](docs/projects/03-universal-rc-remote-nrf24.md) |
 | 04 | **Custom 30A Brushless ESC** | STM32, MOSFET 3-Phase Bridge, IR2101/DRV8302, Back-EMF, Pico Scope | Rancangan Hardware & Firmware | [04-custom-30a-brushless-esc.md](docs/projects/04-custom-30a-brushless-esc.md) |
 | 05 | **Diagnostik & Perbaikan Heltec LoRa V1.2** | Heltec Wireless Tracker V1.2 (SX1262), Analisis Short Rail 3.3V, ESP32-S3 | Diagnostik & Rencana Uji | [05-heltec-lora-tracker-repair.md](docs/projects/05-heltec-lora-tracker-repair.md) |
-| 06 | **Akuisisi Sensor Strain Gauge ESP32-S3** | Y3 Strain Gauge Amp, BF350-3AA, Voltage Divider, ESP32-S3 ADC | Uji Eksperimental & Kalibrasi | [06-strain-gauge-esp32-s3.md](docs/projects/06-strain-gauge-esp32-s3.md) |
-| 07 | **IoT Portable pH & Water Monitor (KKN)** | ESP32, Sensor pH, Ultrasonik, SIM800L GSM, LCD I2C, Relay 2-Ch | Desain Sistem Offline/Online | [07-kkn-iot-ph-water-monitor.md](docs/projects/07-kkn-iot-ph-water-monitor.md) |
+| 06 | **Akuisisi Sensor Strain Gauge ESP32-S3** | Y3 Strain Gauge Amp, BF350-3AA, Voltage Divider, ESP32-S3 ADC | [GitHub Repo](https://github.com/achmad-rufi/IoT_Railway_Monitoring) · Uji Kalibrasi | [06-strain-gauge-esp32-s3.md](docs/projects/06-strain-gauge-esp32-s3.md) |
+| 07 | **IoT Portable pH & Water Monitor (KKN)** | ESP32, Sensor pH, Ultrasonik, SIM800L GSM, LCD I2C, Relay 2-Ch | [GitHub Repo](https://github.com/achmad-rufi/Portable-tool-for-measuring-pH-and-IOT-in-fish-ponds) · Sistem Lapangan | [07-kkn-iot-ph-water-monitor.md](docs/projects/07-kkn-iot-ph-water-monitor.md) |
 
 ### 2. Otomasi Industri, PLC & Computer Vision
 | # | Proyek | Teknologi Utama | Status | Dokumentasi |
@@ -56,6 +56,18 @@ flowchart LR
 | 12 | **Danceine AI Bridge (Premiere Pro CEP)** | Adobe CEP 12, Node.js HTTP Bridge, ExtendScript JSX, Python, MCP, `.mogrt`/`.prfpset` | Terpasang & Aktif di Lokal | [12-danceine-premiere-cep-bridge.md](docs/projects/12-danceine-premiere-cep-bridge.md) |
 | 13 | **Antigravity Illustrator Bridge (Illustrator CEP)** | Adobe CEP 9, Node.js HTTP Bridge, ExtendScript JSX, MCP, Vector Layering | Terpasang & Aktif di Lokal | [13-antigravity-illustrator-cep-bridge.md](docs/projects/13-antigravity-illustrator-cep-bridge.md) |
 | 14 | **Pipeline Aset Video Short 9:16** | Ilustrasi Karakter PNG Transparan, Latar Laboratorium Terpisah, Premiere Pro | Alur Produksi Konten | [14-faceless-shorts-asset-pipeline.md](docs/projects/14-faceless-shorts-asset-pipeline.md) |
+
+---
+
+## Repositori Publik Lainnya di GitHub (`achmad-rufi`)
+Selain proyek terdokumentasi di atas, beberapa proyek kode lain sudah tersedia publik di akun GitHub [achmad-rufi](https://github.com/achmad-rufi?tab=repositories):
+* [ESP32-C3-RC-Boxer-Controller](https://github.com/achmad-rufi/ESP32-C3-RC-Boxer-Controller) (`C++`, MIT) — *ESP32-C3 Wi-Fi RC Car Controller (Boxer Transmitter Mode) with real-time WebSocket dashboard*
+* [Smart-Building-Occupancy-Detection](https://github.com/achmad-rufi/Smart-Building-Occupancy-Detection) (`Jupyter Notebook`)
+* [esp32-mqtt-control](https://github.com/achmad-rufi/esp32-mqtt-control) (`HTML`)
+* [Control-Relay-for-pc](https://github.com/achmad-rufi/Control-Relay-for-pc) — kendali relay PC jarak jauh
+* [Making-arduino-minimum-system](https://github.com/achmad-rufi/Making-arduino-minimum-system) — sistem minimum mikrokontroler Arduino/AVR
+* [Cara-pakai-Esp32-untuk-pertama-kali](https://github.com/achmad-rufi/Cara-pakai-Esp32-untuk-pertama-kali) (`C++`)
+* [El_Engineer](https://github.com/achmad-rufi/El_Engineer) (`Jupyter Notebook`) & [PAKSA](https://github.com/achmad-rufi/PAKSA) (`HTML`)
 
 ---
 

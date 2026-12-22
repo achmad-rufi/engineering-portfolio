@@ -8,6 +8,7 @@
 | **Perangkat Keras** | ESP32, Sensor pH, Sensor Ultrasonik, SIM800L GSM, 5 Push Button, LCD I2C, Relay 2-Channel, Buzzer, 3 LED |
 | **Mode Operasi** | Offline Mandiri (LCD + Tombol Fisik) & Online IoT/Telegram via GSM |
 | **Status** | Desain sistem & logika antarmuka lapangan |
+| **Repositori Kode** | [achmad-rufi/Portable-tool-for-measuring-pH-and-IOT-in-fish-ponds](https://github.com/achmad-rufi/Portable-tool-for-measuring-pH-and-IOT-in-fish-ponds) |
 | **Sumber Riwayat** | ChatGPT (`IoT PH Sensor Design`) |
 
 ---
