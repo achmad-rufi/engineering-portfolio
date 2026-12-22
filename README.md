@@ -41,7 +41,7 @@ flowchart LR
 ### 2. Otomasi Industri, PLC & Computer Vision
 | # | Proyek | Teknologi Utama | Status | Dokumentasi |
 |---|---|---|---|---|
-| 08 | **Perlintasan Kereta Api Otomatis (ITERA × PT KAI)** | Mitsubishi FX5U PLC, 4× Sensor JAVS18-1022K, Motor HOULE 180W, Intel NUC, YOLO | Proyek Tim Hiliriset (Pra-DED & Prototipe) | [08-railway-level-crossing-plc-vision.md](docs/projects/08-railway-level-crossing-plc-vision.md) |
+| 08 | **Perlintasan Kereta Api Otomatis (ITERA × PT KAI)** | Mitsubishi FX5U PLC, 4× Sensor JAVS18-1022K, Motor HOULE 180W, Intel NUC, YOLO | [PAKSA Simulator](https://github.com/achmad-rufi/PAKSA) · Pra-DED & Prototipe | [08-railway-level-crossing-plc-vision.md](docs/projects/08-railway-level-crossing-plc-vision.md) |
 | 09 | **Penghitung Bibit Ikan Otomatis** | Python, OpenCV (Thresholding, Morphology, Contours, Bounding Box) | Proyek Pengolahan Citra Digital | [09-fish-fry-counter-opencv.md](docs/projects/09-fish-fry-counter-opencv.md) |
 
 ### 3. Aplikasi Web, Digital Twin & AI Lokal
@@ -62,12 +62,13 @@ flowchart LR
 ## Repositori Publik Lainnya di GitHub (`achmad-rufi`)
 Selain proyek terdokumentasi di atas, beberapa proyek kode lain sudah tersedia publik di akun GitHub [achmad-rufi](https://github.com/achmad-rufi?tab=repositories):
 * [ESP32-C3-RC-Boxer-Controller](https://github.com/achmad-rufi/ESP32-C3-RC-Boxer-Controller) (`C++`, MIT) — *ESP32-C3 Wi-Fi RC Car Controller (Boxer Transmitter Mode) with real-time WebSocket dashboard*
-* [Smart-Building-Occupancy-Detection](https://github.com/achmad-rufi/Smart-Building-Occupancy-Detection) (`Jupyter Notebook`)
-* [esp32-mqtt-control](https://github.com/achmad-rufi/esp32-mqtt-control) (`HTML`)
-* [Control-Relay-for-pc](https://github.com/achmad-rufi/Control-Relay-for-pc) — kendali relay PC jarak jauh
-* [Making-arduino-minimum-system](https://github.com/achmad-rufi/Making-arduino-minimum-system) — sistem minimum mikrokontroler Arduino/AVR
-* [Cara-pakai-Esp32-untuk-pertama-kali](https://github.com/achmad-rufi/Cara-pakai-Esp32-untuk-pertama-kali) (`C++`)
-* [El_Engineer](https://github.com/achmad-rufi/El_Engineer) (`Jupyter Notebook`) & [PAKSA](https://github.com/achmad-rufi/PAKSA) (`HTML`)
+* [Smart-Building-Occupancy-Detection](https://github.com/achmad-rufi/Smart-Building-Occupancy-Detection) (`Jupyter Notebook`) — klasifikasi okupansi ruangan (*Random Forest*) berbasis sensor suhu, cahaya, dan CO₂
+* [esp32-mqtt-control](https://github.com/achmad-rufi/esp32-mqtt-control) (`HTML` / `C++`) — kendali LED ESP32 via MQTT HiveMQ & dashboard web HTTPS
+* [Control-Relay-for-pc](https://github.com/achmad-rufi/Control-Relay-for-pc) — skematik kendali relay PC berbasis ESP32
+* [Making-arduino-minimum-system](https://github.com/achmad-rufi/Making-arduino-minimum-system) — skematik, layout PCB, dan model 3D ATmega328P-PU (EasyEDA)
+* [Cara-pakai-Esp32-untuk-pertama-kali](https://github.com/achmad-rufi/Cara-pakai-Esp32-untuk-pertama-kali) (`C++`) — starter sketch ESP32 + LCD 16×2 I2C
+* [PAKSA](https://github.com/achmad-rufi/PAKSA) (`HTML`) — simulator replay interaktif perlintasan kereta api JAVS18 / FX5U
+* [El_Engineer](https://github.com/achmad-rufi/El_Engineer) (`Jupyter Notebook`) — catatan kuliah & web statis
 
 ---
 

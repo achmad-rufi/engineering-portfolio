@@ -9,6 +9,7 @@
 | **Kendali Vital (PLC)** | Mitsubishi FX5U-32MT/ES (GX Works3), 4× Sensor Roda JAVS18-1022K (`A1/A2/B1/B2`), Motor Palang HOULE 180W 24V DC, Limit Switch |
 | **Pemantauan Non-Vital** | Intel NUC (Python GUI, Data Logger, Deteksi Objek YOLO) |
 | **Status** | Proyek berjalan: Master PRD Rev. B, Dokumen Pra-DED / BED Tahap I, & Presentasi Akhir |
+| **Simulator Replay** | [achmad-rufi/PAKSA](https://github.com/achmad-rufi/PAKSA) (HTML/SVG simulator 14 skenario JAVS18 / FX5U) |
 | **Sumber Riwayat** | ChatGPT — *All about kuliah* (`Validasi Sensor JAVS18-1022K`, `Proyek BED Dosen`, `Pembahasan Soal Robotika`) |
 
 ---
